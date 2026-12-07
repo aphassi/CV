@@ -2,6 +2,7 @@
 
 Репозиторий с проектами по **Machine Learning, Data Science и
 рекомендательным системам**.
+📄 **[Резюме](./CV.pdf)**
 
 Здесь собраны проекты по табличному ML, рекомендательным алгоритмам,
 анализу текстовых данных и разработке ML-приложений.
@@ -22,7 +23,7 @@
 
 ------------------------------------------------------------------------
 
-### Music Recommendation System
+### [Music Recommendation System](./music_recommendation_system)
 
 Двухэтапная рекомендательная система для музыкальных треков на основе
 истории взаимодействий пользователей.
@@ -33,9 +34,6 @@
 -   feature engineering для пар «пользователь --- трек»;
 -   ранжирование с помощью CatBoost Classifier и CatBoost Ranker;
 -   оценка качества по MAP@20.
-
-Лучший результат в эксперименте показал **CatBoost Ranker: MAP@20 =
-0.00830**.
 
 **Стек:** Python, NumPy, Pandas, SciPy, scikit-learn, CatBoost,
 Matplotlib, Jupyter Notebook

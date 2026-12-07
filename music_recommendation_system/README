@@ -111,7 +111,8 @@ music-recommendation-system/
 ├── README.md
 ├── music-recommendation-system.ipynb
 └── data/
-    └── README.md
+    └── music_dataset.csv
+    |__ tracks_info.csv
 ```
 
 Основной код, эксперименты, графики и сохранённые результаты находятся в
@@ -123,29 +124,6 @@ music-recommendation-system/
 
 -   `music_dataset.csv` --- взаимодействия пользователей с треками;
 -   `tracks_info.csv` --- метаданные музыкальных треков.
-
-Сами CSV-файлы не включены в публичный репозиторий. Инструкция по их
-размещению находится в `data/README.md`.
-
-## Запуск
-
-После добавления данных установите основные зависимости:
-
-``` bash
-pip install numpy pandas scipy scikit-learn catboost matplotlib jupyter
-```
-
-Затем запустите Jupyter Notebook:
-
-``` bash
-jupyter notebook
-```
-
-и откройте:
-
-``` text
-music-recommendation-system.ipynb
-```
 
 В опубликованном ноутбуке сохранены результаты выполненных
 экспериментов, поэтому с основными результатами проекта можно
